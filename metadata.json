@@ -1,0 +1,6 @@
+{
+  "name": "ميزان | Mizan OR",
+  "description": "منصة بحوث العمليات ودعم القرار — حلول البرمجة الخطية والصحيحة، التحليل الثنائي، والرسم البياني التفاعلي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
